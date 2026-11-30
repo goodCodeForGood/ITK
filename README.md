@@ -114,6 +114,15 @@ donations to NumFOCUS are tax-deductible as allowed by law. As with any
 donation, you should consult with your personal tax adviser or the IRS about
 your particular tax situation.
 
+Acknowledgements
+----------------
+
+The Insight Toolkit (ITK) is made possible through the contributions and support of organizations and individuals across the open-source scientific computing community.
+
+We gratefully acknowledge NumFOCUS for fiscal sponsorship and the Insight Software Consortium for its governance and continued support of the project.
+
+We also thank Kitware, Inc., the National Library of Medicine, and the many researchers, developers, and community contributors whose work has helped advance ITK over the years.
+
 Professional Services
 ---------------------
 
